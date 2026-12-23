@@ -1,238 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahmed Abdelkhalek - Resume</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ahmed Abdelkhalek, cloud and platform engineer in Dubai. Google Cloud, Kubernetes, Terraform, GitOps and OpenStack.">
+<meta property="og:title" content="Ahmed Abdelkhalek | Cloud &amp; Platform Engineer">
+<meta property="og:description" content="Cloud, platform and DevOps engineering across Google Cloud, Kubernetes, Terraform and OpenStack.">
+<meta property="og:type" content="profile">
+<title>Ahmed Abdelkhalek | Cloud &amp; Platform Engineer</title>
+<style>
+[hidden]{display:none!important}
+:root{color-scheme:light;--ink:#251f21;--muted:#585254;--line:#eae9ea;--accent:#266458;--tint:#eef5f2;--page:#fff;--navy:#182e32;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;color:var(--ink);background:var(--page)}
+*{box-sizing:border-box}body{margin:0}.wrap{width:min(100% - 2rem,64rem);margin-inline:auto}.hero{padding:clamp(2rem,6vw,4.4rem) 0 2.25rem;background:var(--navy);color:white}.hero-grid{display:grid;gap:1.25rem;align-items:center}.portrait{width:5.75rem;height:5.75rem;object-fit:cover;object-position:center 38%;border-radius:50%;border:2px solid #8fada9}.eyebrow,.role-date{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.eyebrow{color:#bfded6;margin:0}.hero h1{font-size:clamp(2rem,6vw,3.7rem);letter-spacing:-.044em;line-height:1.04;margin:.38rem 0 .55rem}.hero-tools{color:#bfded6;margin:.35rem 0 0;font-weight:620;font-size:.92rem}.subtitle{font-weight:600;font-size:clamp(1rem,3vw,1.4rem);margin:0}.hero ul,.nav ul,.tags{padding:0;list-style:none;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}.hero ul{margin-top:1.2rem}.action{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .8rem;border:1px solid #92aca9;border-radius:.35rem;color:#fff;background:none;font:inherit;font-weight:650;cursor:pointer;text-decoration:none}.action:hover{background:#2b4749}.nav{border-bottom:1px solid var(--line);background:var(--tint)}.nav a{display:inline-flex;align-items:center;min-height:44px;padding:.25rem .55rem;color:var(--accent);font-weight:650;text-decoration:none}.nav a:hover,.nav a:focus-visible{text-decoration:underline}.skip{position:absolute;left:1rem;top:.6rem;transform:translateY(-200%);padding:.45rem .8rem;background:white;color:var(--accent)}.skip:focus{transform:none;z-index:3}:focus-visible{outline:3px solid #438c7c;outline-offset:3px}
+main{padding:1.6rem 0 2rem}section{padding:1.3rem 0 1.65rem;border-bottom:1px solid var(--line)}h2,h3,p,ul{margin-top:0}h2{font-size:clamp(1.45rem,3.2vw,2rem);letter-spacing:-.03em;line-height:1.2;margin-bottom:.8rem}h3{font-size:1.12rem;line-height:1.35;margin-bottom:.15rem}p:last-child,ul:last-child{margin-bottom:0}.summary{font-size:1.08rem;max-width:69ch}.tags{margin-top:1rem}.tags li{padding:.18rem .56rem;background:var(--tint);color:var(--accent);font-weight:660;font-size:.86rem;border-radius:.25rem}.role{padding:1rem 0}.role+.role{border-top:1px solid var(--line)}.role header{display:flex;justify-content:space-between;gap:.35rem 1rem;align-items:baseline;flex-wrap:wrap}.role-date,.muted{color:var(--muted)}.role ul,.certs{padding-left:1.2rem;margin-top:.45rem}.role li,.certs li{padding:.12rem 0}.details-grid{display:grid;gap:1.2rem 2rem}.details-grid section{min-width:0}.skills{display:grid;gap:.6rem 1.4rem;margin-bottom:0}.skills div{padding:.55rem 0;border-top:1px solid var(--line)}dt{font-weight:680}dd{color:var(--muted);margin:0}.foot{padding:0 0 1.6rem;color:var(--muted);font-size:.88rem}.foot a{color:var(--accent)}
+.practice-map{margin-top:1.5rem}.practice-map h3{margin-bottom:.65rem}.practice-grid{display:grid;gap:.65rem;padding:0;margin:0;list-style:none}.practice-card{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.75rem;padding:.75rem;border:1px solid #d6e5e0;border-radius:.5rem;background:var(--tint)}.practice-card strong{display:block;font-size:.92rem}.practice-card small{display:block;color:var(--muted);font-size:.82rem;line-height:1.38}.practice-icon{display:grid;place-items:center;width:2.3rem;height:2.3rem;color:var(--accent);border-radius:.4rem;background:white}.practice-icon svg{width:1.35rem;height:1.35rem}.print-only{display:none}
+@media(min-width:46rem){.practice-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.practice-card+.practice-card::after{content:"";height:2px;width:1rem;position:absolute;right:100%;top:50%;background:#b9d3ca}}
+@media screen{
+.timeline{--rail:#b9d3ca;--dot:#327769;position:relative;margin-left:.42rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;inset:1.65rem auto .8rem 0;width:2px;background:var(--rail)}
+.timeline .role{position:relative}
+.timeline .role::before{content:"";position:absolute;left:-1.4rem;top:1.44rem;width:.65rem;height:.65rem;border:2px solid var(--dot);border-radius:50%;background:white;transform:translateX(calc(-50% + 1px))}
+.timeline .current::before{background:var(--dot);box-shadow:0 0 0 4px var(--tint)}
+.timeline .current .role-date{color:var(--accent)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.action{transition:background-color 150ms ease,border-color 150ms ease}
+.hero-grid{animation:resume-intro 420ms cubic-bezier(.2,.75,.3,1) both}
+.practice-card{transition:background-color 180ms ease,transform 180ms ease}
+@media(hover:hover){.practice-card:hover{background:#e3efe9;transform:translateY(-2px)}}
+.motion-pass{animation:resume-detail 420ms cubic-bezier(.2,.75,.3,1) both}
+.practice-card:nth-child(2).motion-pass{animation-delay:50ms}.practice-card:nth-child(3).motion-pass{animation-delay:100ms}
+.timeline .role.motion-pass::before{animation:resume-dot 500ms ease-out both}
+@keyframes resume-detail{from{opacity:.88;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes resume-dot{from{box-shadow:0 0 0 .32rem #b9d3ca}to{box-shadow:0 0 0 .03rem transparent}}
+@keyframes resume-intro{from{opacity:.94;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(min-width:42rem){.hero-grid{grid-template-columns:auto 1fr;gap:1.65rem}.portrait{width:8rem;height:8rem}.nav ul{gap:1rem}.details-grid,.skills{grid-template-columns:1fr 1fr}}
+@media print{body{font-size:10pt;line-height:1.32}.hero{background:none;color:#111;padding:.15in 0 .08in}.hero h1{font-size:26pt}.eyebrow,.role-date{color:#333}.wrap{width:100%}.portrait,.nav,.foot,.skip,.practice-map,.hero li:has(button){display:none!important}.hero-grid{display:block}.hero ul{margin-top:.06in;gap:.15in}.action{min-height:0;color:#111;padding:0;border:0}main{padding:0}section{padding:.07in 0 .1in}h2{font-size:14pt;margin-bottom:.06in}h3{font-size:11pt}.summary{font-size:10pt;max-width:none}.tags{margin-top:.05in}.tags li{padding:0 .06in}.role{padding:.06in 0;break-inside:avoid}.details-grid,.skills{grid-template-columns:1fr 1fr;gap:.03in .18in}.skills div{padding:.03in 0}.skills div,.details-grid section{break-inside:avoid} .subtitle{font-size:13pt}.hero-tools{color:#333;font-size:8pt;margin:.02in 0}.hero h1{margin:.05in 0}.hero{padding:0 0 .04in}.role ul,.certs{margin-top:.04in}.role li,.certs li{padding:0}.role{padding:.04in 0}section{padding:.045in 0 .055in}.tags{margin-top:.035in}.tags li,.role-date,.eyebrow{font-size:8pt}h2{font-size:13pt;margin-bottom:.04in}p{margin-bottom:.06in}.summary{font-size:9.5pt}body{font-size:9.5pt;line-height:1.22} @page{margin:.42in}}
+</style>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <img src="images/profile-pic.png" alt="Profile Picture" 
-      style="width: 100Px; height: auto; border-radius: 50%;">
-       <h1>Ahmed Abdelkhalek Hassanien</h1>
-      <h2>Cloud Engineer</h2>
-      <p class="custom-text1">GCP | Kubernetes | OpenStack | Multi Cloud | DevOps   </p>
-      <p class="custom-text">Cairo, Egypt | <i class="fas fa-phone"></i> +201140005146 | <a href="https://wa.me/201140005146" target="_blank"><i class="fab fa-whatsapp"></i></a> | <a href="https://www.linkedin.com/in/ahmedabdelkhaleq/" target="_blank"><i class="fab fa-linkedin"></i></a> | <a href="mailto:eng.ahmed7007@gmail.com">eng.ahmed7007@gmail.com</a></p>
-   
+<a href="#main" class="skip">Skip to resume</a>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <img class="portrait" src="images/profile-pic.png" alt="Ahmed Abdelkhalek" width="128" height="128">
+    <div>
+      <p class="eyebrow">Dubai, UAE</p>
+      <h1>Ahmed Abdelkhalek</h1>
+      <p class="subtitle">Cloud, Platform &amp; DevOps Engineer</p>
+      <p class="hero-tools">Linux · Google Cloud · Kubernetes · Terraform</p>
+      <ul aria-label="Contact and resume options">
+        <li><a class="action" href="mailto:eng.ahmed7007@gmail.com">Email</a></li>
+        <li><a class="action" href="https://www.linkedin.com/in/ahmedabdelkhalek2/">LinkedIn</a></li>
+        <li><button class="action" type="button" id="print-resume" hidden>Print / Save PDF</button></li>
+      </ul>
     </div>
-  </header>
-  <nav>
-    <ul>
-      <li><a href="#summary">Summary</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#languages">Languages</a></li>
-      <li><a href="#badges">Badges</a></li>
-      
-    
-    </ul>
-  </nav>
-  <main>
-    <a href="AhmedAbdelkhalek-CV-ex.pdf" download="AhmedAbdelkhalek-CV.pdf" class="cta">Download My CV</a>
-
-    
-    <section id="Summary">
-      <h2>Professional Summary</h2>
-        <p>cloud computing, Linux administration, Kubernetes, OpenStack, GCP ,expert with over 8+ years of experience can design, integrate, and deploy durable Cloud solutions. Through anticipating issues in large cloud-based environments and scripting ability in Python, Bash, and Ansible, and many other tools, this experience has proven improvements and ingenuities. have excellent critical thinking skills and always focus on the customer’s requirements, have implemented, and supported several clouds to address various enterprise requirements in terms of performance and ability.</p>
+  </div>
+</header>
+<nav class="nav" aria-label="Resume sections">
+  <ul class="wrap" style="margin-inline:auto">
+    <li><a href="#summary">Summary</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#badges">Certifications</a></li><li><a href="#education">Education</a></li>
+  </ul>
+</nav>
+<main id="main" class="wrap">
+  <section id="summary" aria-labelledby="summary-heading">
+    <h2 id="summary-heading">Profile</h2>
+    <p class="summary">I have 10 years in telecom and infrastructure engineering, including more than six years in cloud. My work spans Linux administration, Kubernetes and OpenStack operations, GitOps delivery, and infrastructure as code. I build self-service tools for engineering teams and lead incident response, upgrades, and production releases.</p>
+    <ul class="tags" aria-label="Core technologies"><li>Linux</li><li>Google Cloud</li><li>Kubernetes / GKE</li><li>Terraform</li><li>Argo CD</li><li>OpenStack</li></ul>
+    <div class="practice-map" aria-labelledby="practice-heading">
+      <h3 id="practice-heading">Platform engineering at a glance</h3>
+      <ul class="practice-grid">
+        <li class="practice-card">
+          <span class="practice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="4" y="4" width="16" height="6" rx="1.5"/><rect x="4" y="14" width="16" height="6" rx="1.5"/><path d="M7 7h2m-2 10h2"/></svg></span>
+          <div><strong>Infrastructure</strong><small>Linux · Google Cloud · GKE · OpenStack</small></div>
+        </li>
+        <li class="practice-card">
+          <span class="practice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 7v10m0-3c0-4 12 0 12-6"/></svg></span>
+          <div><strong>Delivery</strong><small>Terraform · Argo CD · Helm · CI/CD</small></div>
+        </li>
+        <li class="practice-card">
+          <span class="practice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-6 4 12 3-6h4"/></svg></span>
+          <div><strong>Reliability</strong><small>Prometheus · Grafana · Incident response</small></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section id="experience" aria-labelledby="experience-heading">
+    <h2 id="experience-heading">Experience</h2>
+    <div class="timeline">
+    <article class="role current">
+      <header><h3>e&amp; (Etisalat UAE) · Cloud &amp; DevOps Expert/Lead</h3><span class="role-date">Mar 2026 to present</span></header>
+      <ul>
+        <li>Built a self-service platform with Terraform modules, Helm templates and standard CI/CD pipelines that let teams provision infrastructure and deploy independently.</li>
+        <li>Operate GitOps delivery across development, staging and production clusters using Argo CD and Helm, with automated tests and rollback.</li>
+        <li>Run Kubernetes upgrades, disaster recovery tests and release readiness. Use Prometheus, Grafana and service-level objectives to guide production operations and incident response.</li>
+      </ul>
+    </article>
+    <article class="role">
+      <header><h3>Deloitte · Senior Cloud/DevOps Consultant</h3><span class="role-date">Sep 2024 to Mar 2026</span></header>
+      <ul>
+        <li>Designed Google Cloud infrastructure with Terraform and migrated containerized applications to Google Kubernetes Engine.</li>
+        <li>Built CI/CD pipelines, deployed event-driven services with Cloud Functions and Pub/Sub, and set up monitoring, alerts and incident runbooks.</li>
+        <li>Managed and mentored analysts, reviewed deliverables and helped resolve technical issues across projects.</li>
+      </ul>
+    </article>
+    <article class="role">
+      <header><h3>Ericsson · Cloud Engineer</h3><span class="role-date">Mar 2020 to Sep 2024</span></header>
+      <ul>
+        <li>Designed and deployed OpenStack and Kubernetes clouds for telecom customers, operating bare-metal infrastructure, virtual machines and containers.</li>
+        <li>Deployed and expanded network functions virtualization infrastructure, and used Linux, Prometheus and Grafana to support production environments.</li>
+      </ul>
+    </article>
+    <article class="role">
+      <header><h3>Ericsson · Earlier network operations roles</h3><span class="role-date">Oct 2016 to Mar 2020</span></header>
+      <p>Supported access networks through incident response, acceptance tests, and hardware and signaling cutovers. Automated recurring work with Python, Bash and Expect and led a first-line support team.</p>
+    </article>
+    </div>
+  </section>
+  <section id="skills" aria-labelledby="skills-heading">
+    <h2 id="skills-heading">Technical skills</h2>
+    <dl class="skills">
+      <div><dt>Cloud &amp; containers</dt><dd>Google Cloud, GKE, Kubernetes, Docker, Helm, OpenStack</dd></div>
+      <div><dt>Infrastructure &amp; automation</dt><dd>Terraform, OpenTofu, Ansible, Python, Bash, Linux</dd></div>
+      <div><dt>Delivery &amp; security</dt><dd>Argo CD, GitHub Actions, GitLab CI, Jenkins, Vault, RBAC</dd></div>
+      <div><dt>Reliability &amp; operations</dt><dd>Prometheus, Grafana, SLIs and SLOs, incident response, disaster recovery</dd></div>
+    </dl>
+  </section>
+  <div class="details-grid">
+    <section id="badges" aria-labelledby="certs-heading">
+      <h2 id="certs-heading">Certifications</h2>
+      <ul class="certs">
+        <li>Google Cloud Professional Cloud Architect</li>
+        <li>Google Cloud Associate Cloud Engineer</li>
+        <li>HashiCorp Certified: Terraform Associate (003)</li>
+        <li>Ericsson Certified Associate: Ericsson Cloud</li>
+      </ul>
     </section>
-    <section id="experience">
-      <h2>Experience</h2>
-        <div class="job">
-          <h3>
-            <img src="images/Deloitte-Symbol.png" alt="Deloitte Logo" style="width: 20px; height: auto; margin-right: 10px;">
-            Deloitte. | Senior Cloud Consultant</h3>
-          <p><strong>Sep 2024 – Current</strong></p>
-          <ul>
-            <li>Developed serverless web application using App Engine and Cloud Functions, demonstrating proficiency in cloud-native development.</li>
-            <li>Assisted in migrating departmental applications to Google Cloud, gaining practical experience in lift-and-shift and re-architecting strategies.</li>
-            <li>Contributed to cloud cost optimization efforts by utilizing Cloud Billing reports and cost management tools.</li>
-            <li>Participated in cloud security workshops and implemented basic security best practices in test environments.</li>
-            <li>Automated infrastructure deployment using Terraform and Google Cloud Deployment Manager, reducing manual configuration time by almost 75%.</li>
-            <li>Implemented continuous integration and continuous deployment (CI/CD) pipelines using and GitHub Actions.</li>
-            <li>Containerized legacy applications using Docker and migrated to Google Kubernetes Engine, improving scalability, and reducing infrastructure complexity.</li>
-            <li>Developed monitoring and alerting solutions using (Cloud Monitoring), enabling proactive issue detection, and reducing mean time.</li>
-            <li>Created serverless data processing workflows using Cloud Functions and Pub/Sub, handling over 1 million events per day with 99.9% reliability.</li>
-          </ul>
-        </div>
-        <div class="job">
-          <h3>
-            <img src="images/Ericsson-Emblem.png" alt="Deloitte Logo" style="width: 20px; height: auto; margin-right: 10px;">
-            Ericsson | Cloud Engineer</h3>
-          <p ><strong>March 2020 – Sep 2024</strong></p>
-          <ul>
-            <li>Conducted over 40+ technical presentations, effectively communicating complex technical concepts and solutions to both technical and non-technical customer stakeholders, resulting in a significant increase up to 50% in client understanding and satisfaction.</li>
-            <li>Provided detailed technical documentation, authored 15+ comprehensive technical documents and user guides, facilitating smooth project execution and client onboarding, reducing support tickets by 25%.</li>
-            <li>Maintained regular contact with clients to understand their requirements, provide updates on progress, and resolve issues, ensuring maximum customer satisfaction and professional relationships.</li>
-            <li>Collaborated with cross-functional teams on 5 major projects, achieving almost a 100% on-time delivery rate.</li>
-            <li>Conducted training sessions and workshops to enhance team knowledge of cloud technologies and boost technical skills.</li>
-            <li>Experience as an OpenStack/Linux administrator, integrating OpenStack, cloud computing, virtualization, Linux system administration, and configuration management.</li>
-            <li>Designed and deployed clouds based on OpenStack and Kubernetes for customers.</li>
-            <li>Managed multiple clouds for enterprises on bare metal, virtual machines, and containers to address different project needs.</li>
-            <li>Experience with OpenStack components such as Neutron, Nova, Cinder, Horizon, Ceilometer, Heat, Glance, and Swift.</li>
-            <li>Created and managed multiple tenants in a cloud, set quotas, triggered alarms, created networks, and customized templates.</li>
-            <li>Experience in systems automation using BASH, Python, Perl, and Expect scripting.</li>
-            <li>Developed more than 50+ scripts and tools with Python and Bash scripting to automate tasks and improve efficiency, reducing manual tasks by 50%.</li>
-            <li>Experience with Docker and SQL.</li>
-            <li>Familiarity with monitoring frameworks such as Data Dog, Grafana, Prometheus, and Dynatrace.</li>
-            <li>Advanced knowledge in Linux system administration, working across the entire Linux stack from kernel, networking, storage, to applications.</li>
-            <li>Practical understanding of network fundamentals (DNS, DHCP, TCP/IP, routing, switching, HTTP) and good troubleshooting skills at all levels.</li>
-            <strong style="display: inline-block; vertical-align: middle; margin-left: -30px;">
-              <img src="images/trophy.png" alt="Winning Cup" style="width: 30px;height:auto;vertical-align: baseline ;">
-              <span style="vertical-align: super;">Projects Management and Achievements:</span>
-            </strong>
-            <li>Successfully implemented NFVI environments for TE and Etisalat-Misr, receiving customer appreciation for dedication and prompt support.</li>
-            <li>Expanded multiple Clusters (Kubernetes) and NFVI for customers in Egypt and the Gulf, managing both hardware and software.</li>
-            <li>Provisioned and managed multiple cloud environments for enterprises, utilizing OpenStack components.</li>
-            <li>Developed and maintained scripts for automation using Python, Bash, and Expect scripting to streamline operational processes.</li>
-            <li>Configured and deployed servers to support new cloud-based applications, resulting in improved scalability and performance.</li>
-            <li>Managed NFVI environments for clients like TE and Etisalat-Misr and Orange and STC, receiving customer appreciation for prompt support and dedication.</li>
-            <li>Utilized monitoring frameworks (Prometheus, Grafana) to ensure optimal performance and reliability in a 24x7 production environment.</li>
-            <li>Created and managed multiple tenants in the cloud, establishing quotas, triggering alarms, and customizing heat templates for resource management.</li>
-          </ul>
-        </div>
-
-        <div class="job">
-          <h3>
-            <img src="images/Ericsson-Emblem.png" alt="Deloitte Logo" style="width: 20px; height: auto; margin-right: 10px;">
-            Ericsson | L2 Support Engineer</h3>
-          <p><strong>Oct 2018 – Mar 2020</strong></p>
-          <ul>
-            <li>Created scripts with tools like Python, Bash, and Expect scripting.</li>
-            <li>Managed daily tasks using Linux systems.</li>
-            <li>Proficient in SQL queries.</li>
-            <li>Provided customer support to manage all customer tasks and needs.</li>
-            <li>Automated daily and monthly tasks as an Automation Engineer.</li>
-            <li>Handled BSS operations in Etisalat Misr Managed Service Project.</li>
-            <li>Troubleshot access network problems and outages.</ ```html
-            <li>Performed BSS network configurations (parameter configuration, new features trials, etc.).</li>
-            <li>Implemented cutovers.</li>
-            <li>Prepared scripts for expansions and performed expansions during low traffic times (Hardware Expansion, signaling, etc.).</li>
-            <li>Handled BSS performance degradation issues.</li>
-            <li>Managed network outages and emergencies with the 2nd and 3rd line support teams.</li>
-            <li>Conducted new node hardware and functional acceptance tests with the roll-out teams.</li>
-            <li>Collected traces and dumps.</li>
-            <li>Documented customer support processes and procedures, resulting in a reduction of customer support errors.</li>
-            <li>Supported customers with issues by opening CSRs with the global support team and following up on them.</li>
-            <li><strong>Team Leader: </strong> Managed a team of 8 members, providing daily support and guidance. Conducted knowledge enhancement sessions, addressed team queries, and coordinated with the management team to ensure smooth operations and continuous improvement. Actively contributed to the professional growth and development of team members.</li>
-          </ul>
-        </div>
-
-        <div class="job">
-          <h3>
-            <img src="images/Ericsson-Emblem.png" alt="Deloitte Logo" style="width: 20px; height: auto; margin-right: 10px;">
-            Ericsson | L1 and BackOffice Engineer</h3>
-          <p><strong>Oct 2017 – Oct 2018</strong></p>
-          <ul>
-            <li>Handled performance degradation issues for the access network.</li>
-            <li>Analyzed and corrected configuration errors of Ericsson BSS Nodes.</li>
-            <li>Troubleshot access network problems and outages.</li>
-            <li>Supported Field Maintenance Engineers' activities on-site for two vendors (ERICSSON - ZTE).</li>
-            <li>Performed periodic network backups and health checks to determine network status.</li>
-            <li>Analyzed RAN system and KPIs.</li>
-            <li>Provided troubleshooting and technical support for all BSS-related nodes.</li>
-            <li>Handled customer requests related to BSS and escalated to L2 if required.</li>
-            <li>Troubleshot alarms for all BSS-related nodes for two vendors (Ericsson and ZTE).</li>
-            <li>Managed tickets and issues escalated from FO or PM and other stakeholders.</li>
-            <li>Troubleshot and resolved all incidents, service requests, problems, and trouble tickets.</li>
-            <li>Utilized AMOS/MOSHELL, OSS Common, and other Ericsson tools in troubleshooting.</li>
-            <li>Investigated and analyzed critical technical faults for the network.</li>
-          </ul>
-        </div>
-
-        <div class="job">
-          <h3>
-            <img src="images/Ericsson-Emblem.png" alt="Deloitte Logo" style="width: 20px; height: auto; margin-right: 10px;">
-            Ericsson | Performance Monitoring Engineer</h3>
-          <p><strong>Mar 2017 – Oct 2017</strong></p>
-          <ul>
-            <li>Monitored network KPIs and analyzed them for any degradation or abnormalities for Ericsson, ZTE, and Huawei.</li>
-            <li>Performed basic troubleshooting to solve problems within team scope.</li>
-            <li>Followed pre-agreed escalation processes for unresolved issues.</li>
-            <li>Created benchmarking reports to compare network status before and after CR implementations.</li>
-            <li>Handled events by monitoring network KPIs during significant times (e.g., Eid, holidays, weekends).</li>
-            <li>Conducted first-level troubleshooting on the network within Etisalat Managed Service.</li>
-            <li>Responsible for daily and weekly KPI health checks.</li>
-          </ul>
-        </div>
-
-        <div class="job">
-          <h3>
-            <img src="images/Ericsson-Emblem.png" alt="Deloitte Logo" style="width: 20px; height: auto; margin-right: 10px;">
-            Ericsson | Front Office Engineer</h3>
-          <p><strong>Oct 2016 – Mar 2017</strong></p>
-          <ul>
-            <li>Monitored all alarms, including operator, air conditioning, battery, and DC alarms for Ericsson, ZTE, and Huawei networks.</li>
-            <li>Contacted the site retention team for non-permanent alarms based on the area.</li>
-            <li>Checked onsite configurations and assisted FM when needed.</li>
-            <li>Investigated internal faults on the BTS using fault codes.</li>
-            <li>Identified cabinet and TRU types, fault codes, and serial numbers.</li>
-            <li>Maintained alarm logs for sites.</li>
-            <li>Monitored internal and external alarms of all Ericsson and ZTE sites and servers.</li>
-          </ul>
-        </div>
-        
-
-      </section>
-        <section id="education">
-          <h2>Education</h2>
-          <p><strong>Bachelor’s in Electronics and Communications Engineering</strong><br>Mansoura University | Oct 2011 – Aug 2016</p>
-        </section>
-        <section id="skills">
-          <h2>Skills</h2>
-          <ul>
-            <li>Cloud Technologies</li>
-            <li>Containerization: Docker, Kubernetes, OpenShift</li>
-            <li>Virtualization: OpenStack</li>
-            <li>Automation: Bash, Python, Ansible</li>
-            <li>System Administration: Linux, Unix, Windows</li>
-            <li>Monitoring: Grafana, Prometheus, Dynatrace, Datadog</li>
-            <li>SQL: MySQL</li>
-            <li>Network Fundamentals: SDN, DNS, DHCP, TCP/IP, Routing, Switching, HTTP, VRRP</li>
-            <li>YAML/JSON</li>
-            <li>IAAC: Terraform</li>
-            <li>AWS, GCP, Azure</li>
-            <li>CI/CD: Git, GitHub Actions</li>
-          </ul>
-        </section>
-        <section id="languages">
-          <h2>Languages</h2>
-          <ul>
-            <li>English – fluent</li>
-            <li>Arabic – native</li>
-          </ul>
-        </section>
-        <section id="badges">
-          <h2>Badges</h2>
-          <a href="https://www.credly.com/badges/9be040d8-d477-402e-8697-ae06160d9377/public_url" target="_blank">
-            <img src="images/ericsson_associate.png" alt="Cloud Associate ERICSSON" style="width: 100px; height: auto;">
-          </a>
-          <a href="https://www.credential.net/db0936e1-2ff6-4d45-9499-a113a739137a#acc.UIVdzOJb" target="_blank">
-            <img src="images/HX.png" alt="HX Certification" style="width: 100px; height: auto;">
-          </a>
-          <a href="https://www.credly.com/badges/2cad48fc-9c4c-4d99-906d-3a53e28358c3/public_url" target="_blank">
-            <img src="images/ericsson_sales.png" alt="Cloud Sales ERICSSON" style="width: 100px; height: auto;">
-          </a>
-          <a href="https://www.credly.com/badges/d5cf67ee-f746-460d-b6b2-62a7726fb715/public_url" target="_blank">
-            <img src="images/ericsson_automation.png" alt="Cloud Automation ERICSSON" style="width: 100px; height: auto;">
-          </a>
-      
-        </section >
-        <section id="references">
-          <h2>References</h2>
-          <p>Available upon request.</p>
-        </section>
-
-  </main>
-  <footer>
-    <p>© 2024 Ahmed Abdelkhalek. All rights reserved.</p>
-    <p><span id="visitor-counter"></span></p>
-  </footer>
-  <script src="script.js"></script>
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <h3>Bachelor of Electronics and Communications Engineering</h3>
+      <p class="muted">Mansoura University · 2016</p>
+      <p id="languages">Arabic (native) · English (fluent)</p>
+    </section>
+  </div>
+</main>
+<footer class="wrap foot">Ahmed Abdelkhalek · <a href="#main">Back to resume</a></footer>
+<script>
+const printButton = document.getElementById('print-resume');
+printButton.hidden = false;
+printButton.addEventListener('click', () => window.print());
+if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const view = new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('motion-pass');
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: 0.25 });
+  document.querySelectorAll('.practice-card, .timeline .role').forEach(item => view.observe(item));
+}
+</script>
 </body>
 </html>
