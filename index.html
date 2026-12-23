@@ -14,6 +14,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    @media screen and (min-width: 761px) and (max-width: 920px) {
+      .header-inner, .header-nav { gap: 12px; }
+      .nav-list { gap: 2px; }
+      .nav-list a { padding-inline: 7px; }
+    }
+  </style>
   <script>document.documentElement.classList.add('js');</script>
   <script src="script.js" defer></script>
   <script type="application/ld+json">
@@ -57,6 +64,7 @@
             <li><a href="#skills">Skills</a></li>
             <li><a href="#certifications">Certifications</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#languages">Languages</a></li>
           </ul>
         </nav>
         <a class="nav-pdf" href="AhmedAbdelkhalek-CV-ex.pdf" target="_blank" rel="noopener">
@@ -492,11 +500,18 @@
             </div>
             <p class="education-date">Oct 2011 – Aug 2016</p>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="languages" id="languages">
-            <h3 class="languages-title">Languages</h3>
-            <p class="languages-line">Arabic (native) <span aria-hidden="true">·</span> English (fluent)</p>
-          </div>
+    <section class="section" id="languages" aria-labelledby="languages-heading">
+      <div class="wrap section-grid">
+        <header class="section-rail">
+          <p class="section-num">06</p>
+          <h2 id="languages-heading">Languages</h2>
+        </header>
+        <div class="section-body">
+          <p class="languages-line">Arabic (native) <span aria-hidden="true">·</span> English (fluent)</p>
         </div>
       </div>
     </section>
