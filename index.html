@@ -1,184 +1,519 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ahmed Abdelkhalek, cloud and platform engineer in Dubai. Google Cloud, Kubernetes, Terraform, GitOps and OpenStack.">
-<meta property="og:title" content="Ahmed Abdelkhalek | Cloud &amp; Platform Engineer">
-<meta property="og:description" content="Cloud, platform and DevOps engineering across Google Cloud, Kubernetes, Terraform and OpenStack.">
-<meta property="og:type" content="profile">
-<title>Ahmed Abdelkhalek | Cloud &amp; Platform Engineer</title>
-<style>
-[hidden]{display:none!important}
-:root{color-scheme:light;--ink:#251f21;--muted:#585254;--line:#eae9ea;--accent:#266458;--tint:#eef5f2;--page:#fff;--navy:#182e32;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;color:var(--ink);background:var(--page)}
-*{box-sizing:border-box}body{margin:0}.wrap{width:min(100% - 2rem,64rem);margin-inline:auto}.hero{padding:clamp(2rem,6vw,4.4rem) 0 2.25rem;background:var(--navy);color:white}.hero-grid{display:grid;gap:1.25rem;align-items:center}.portrait{width:5.75rem;height:5.75rem;object-fit:cover;object-position:center 38%;border-radius:50%;border:2px solid #8fada9}.eyebrow,.role-date{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.eyebrow{color:#bfded6;margin:0}.hero h1{font-size:clamp(2rem,6vw,3.7rem);letter-spacing:-.044em;line-height:1.04;margin:.38rem 0 .55rem}.hero-tools{color:#bfded6;margin:.35rem 0 0;font-weight:620;font-size:.92rem}.subtitle{font-weight:600;font-size:clamp(1rem,3vw,1.4rem);margin:0}.hero ul,.nav ul,.tags{padding:0;list-style:none;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}.hero ul{margin-top:1.2rem}.action{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .8rem;border:1px solid #92aca9;border-radius:.35rem;color:#fff;background:none;font:inherit;font-weight:650;cursor:pointer;text-decoration:none}.action:hover{background:#2b4749}.nav{border-bottom:1px solid var(--line);background:var(--tint)}.nav a{display:inline-flex;align-items:center;min-height:44px;padding:.25rem .55rem;color:var(--accent);font-weight:650;text-decoration:none}.nav a:hover,.nav a:focus-visible{text-decoration:underline}.skip{position:absolute;left:1rem;top:.6rem;transform:translateY(-200%);padding:.45rem .8rem;background:white;color:var(--accent)}.skip:focus{transform:none;z-index:3}:focus-visible{outline:3px solid #438c7c;outline-offset:3px}
-main{padding:1.6rem 0 2rem}section{padding:1.3rem 0 1.65rem;border-bottom:1px solid var(--line)}h2,h3,p,ul{margin-top:0}h2{font-size:clamp(1.45rem,3.2vw,2rem);letter-spacing:-.03em;line-height:1.2;margin-bottom:.8rem}h3{font-size:1.12rem;line-height:1.35;margin-bottom:.15rem}p:last-child,ul:last-child{margin-bottom:0}.summary{font-size:1.08rem;max-width:69ch}.tags{margin-top:1rem}.tags li{padding:.18rem .56rem;background:var(--tint);color:var(--accent);font-weight:660;font-size:.86rem;border-radius:.25rem}.role{padding:1rem 0}.role+.role{border-top:1px solid var(--line)}.role header{display:flex;justify-content:space-between;gap:.35rem 1rem;align-items:baseline;flex-wrap:wrap}.role-date,.muted{color:var(--muted)}.role ul,.certs{padding-left:1.2rem;margin-top:.45rem}.role li,.certs li{padding:.12rem 0}.details-grid{display:grid;gap:1.2rem 2rem}.details-grid section{min-width:0}.skills{display:grid;gap:.6rem 1.4rem;margin-bottom:0}.skills div{padding:.55rem 0;border-top:1px solid var(--line)}dt{font-weight:680}dd{color:var(--muted);margin:0}.foot{padding:0 0 1.6rem;color:var(--muted);font-size:.88rem}.foot a{color:var(--accent)}
-.practice-map{margin-top:1.5rem}.practice-map h3{margin-bottom:.65rem}.practice-grid{display:grid;gap:.65rem;padding:0;margin:0;list-style:none}.practice-card{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.75rem;padding:.75rem;border:1px solid #d6e5e0;border-radius:.5rem;background:var(--tint)}.practice-card strong{display:block;font-size:.92rem}.practice-card small{display:block;color:var(--muted);font-size:.82rem;line-height:1.38}.practice-icon{display:grid;place-items:center;width:2.3rem;height:2.3rem;color:var(--accent);border-radius:.4rem;background:white}.practice-icon svg{width:1.35rem;height:1.35rem}.print-only{display:none}
-@media(min-width:46rem){.practice-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.practice-card+.practice-card::after{content:"";height:2px;width:1rem;position:absolute;right:100%;top:50%;background:#b9d3ca}}
-@media screen{
-.timeline{--rail:#b9d3ca;--dot:#327769;position:relative;margin-left:.42rem;padding-left:1.4rem}
-.timeline::before{content:"";position:absolute;inset:1.65rem auto .8rem 0;width:2px;background:var(--rail)}
-.timeline .role{position:relative}
-.timeline .role::before{content:"";position:absolute;left:-1.4rem;top:1.44rem;width:.65rem;height:.65rem;border:2px solid var(--dot);border-radius:50%;background:white;transform:translateX(calc(-50% + 1px))}
-.timeline .current::before{background:var(--dot);box-shadow:0 0 0 4px var(--tint)}
-.timeline .current .role-date{color:var(--accent)}
-}
-@media screen and (prefers-reduced-motion:no-preference){
-html{scroll-behavior:smooth}
-.action{transition:background-color 150ms ease,border-color 150ms ease}
-.hero-grid{animation:resume-intro 420ms cubic-bezier(.2,.75,.3,1) both}
-.practice-card{transition:background-color 180ms ease,transform 180ms ease}
-@media(hover:hover){.practice-card:hover{background:#e3efe9;transform:translateY(-2px)}}
-.motion-pass{animation:resume-detail 420ms cubic-bezier(.2,.75,.3,1) both}
-.practice-card:nth-child(2).motion-pass{animation-delay:50ms}.practice-card:nth-child(3).motion-pass{animation-delay:100ms}
-.timeline .role.motion-pass::before{animation:resume-dot 500ms ease-out both}
-@keyframes resume-detail{from{opacity:.88;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-@keyframes resume-dot{from{box-shadow:0 0 0 .32rem #b9d3ca}to{box-shadow:0 0 0 .03rem transparent}}
-@keyframes resume-intro{from{opacity:.94;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
-}
-@media(min-width:42rem){.hero-grid{grid-template-columns:auto 1fr;gap:1.65rem}.portrait{width:8rem;height:8rem}.nav ul{gap:1rem}.details-grid,.skills{grid-template-columns:1fr 1fr}}
-@media print{body{font-size:10pt;line-height:1.32}.hero{background:none;color:#111;padding:.15in 0 .08in}.hero h1{font-size:26pt}.eyebrow,.role-date{color:#333}.wrap{width:100%}.portrait,.nav,.foot,.skip,.practice-map,.hero li:has(button){display:none!important}.hero-grid{display:block}.hero ul{margin-top:.06in;gap:.15in}.action{min-height:0;color:#111;padding:0;border:0}main{padding:0}section{padding:.07in 0 .1in}h2{font-size:14pt;margin-bottom:.06in}h3{font-size:11pt}.summary{font-size:10pt;max-width:none}.tags{margin-top:.05in}.tags li{padding:0 .06in}.role{padding:.06in 0;break-inside:avoid}.details-grid,.skills{grid-template-columns:1fr 1fr;gap:.03in .18in}.skills div{padding:.03in 0}.skills div,.details-grid section{break-inside:avoid} .subtitle{font-size:13pt}.hero-tools{color:#333;font-size:8pt;margin:.02in 0}.hero h1{margin:.05in 0}.hero{padding:0 0 .04in}.role ul,.certs{margin-top:.04in}.role li,.certs li{padding:0}.role{padding:.04in 0}section{padding:.045in 0 .055in}.tags{margin-top:.035in}.tags li,.role-date,.eyebrow{font-size:8pt}h2{font-size:13pt;margin-bottom:.04in}p{margin-bottom:.06in}.summary{font-size:9.5pt}body{font-size:9.5pt;line-height:1.22} @page{margin:.42in}}
-/* Light editorial header. The rest of the resume and its print layout are unchanged. */
-@media screen {
-  .hero{isolation:isolate;position:relative;overflow:hidden;color:#182f2a;padding:clamp(1.75rem,4.5vw,4.375rem) 0 clamp(1.75rem,4vw,3.3rem);border-bottom:1px solid #dfe9e3;background:linear-gradient(112deg,#faf9f4 8%,#f5f8f2 53%,#e7f2eb 100%)}
-  .hero::before{content:"";position:absolute;z-index:-1;width:34rem;aspect-ratio:1;right:-13rem;top:-17rem;border:1px solid rgba(52,100,82,.12);border-radius:50%;box-shadow:0 0 0 2.6rem rgba(52,100,82,.033),0 0 0 5.2rem rgba(52,100,82,.024);pointer-events:none}
-  .hero-grid{grid-template-columns:minmax(0,1fr);gap:1rem}
-  .portrait{display:block;width:5.6rem;height:5.6rem;object-position:center;border:4px solid #fff;outline:1px solid #d0ded4;box-shadow:0 .4rem 1.4rem rgba(34,67,51,.12)}
-  .hero .eyebrow{display:flex;align-items:center;gap:.55rem;color:#376757;font-size:.75rem;letter-spacing:.11em}
-  .hero .eyebrow::before{content:"";width:1.1rem;height:2px;background:#5b8a77}
-  .hero h1{font-size:clamp(2.05rem,5.5vw,3.75rem);margin:.38rem 0 .5rem;line-height:1.02}
-  .hero .subtitle{color:#253d34}
-  .hero-tools{color:#3f6759}
-  .hero ul{margin-top:1.15rem}
-  .hero .action{border-color:#b2c8ba;background:#ffffff8c;color:#245445;border-radius:.55rem;padding-inline:.8rem;font-size:.9rem}
-  .hero .action:hover{background:#e0ede4;border-color:#90b5a1}
-  .hero li:first-child .action{border-color:#285e4c;background:#285e4c;color:#fff}
-  .hero li:first-child .action:hover{border-color:#1d493a;background:#1d493a}
-}
-@media screen and (max-width:41.99rem){.hero::before{right:-25rem;top:-22rem}.hero ul{gap:.4rem}.hero .action{padding-inline:.65rem}}
-@media screen and (min-width:42rem){.hero-grid{grid-template-columns:minmax(0,1fr) auto;gap:2rem}.portrait{grid-column:2;grid-row:1;width:clamp(8rem,14vw,10.5rem);height:clamp(8rem,14vw,10.5rem)}.hero-grid>div{grid-row:1;grid-column:1}}
-</style>
-</head>
-<body>
-<a href="#main" class="skip">Skip to resume</a>
-<header class="hero">
-  <div class="wrap hero-grid">
-    <img class="portrait" src="data:image/webp;base64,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" alt="Ahmed Abdelkhalek" width="352" height="352">
-    <div>
-      <p class="eyebrow">Dubai, UAE</p>
-      <h1>Ahmed Abdelkhalek</h1>
-      <p class="subtitle">Cloud, Platform &amp; DevOps Engineer</p>
-      <p class="hero-tools">Linux · Google Cloud · Kubernetes · Terraform</p>
-      <ul aria-label="Contact and resume options">
-        <li><a class="action" href="mailto:eng.ahmed7007@gmail.com">Email</a></li>
-        <li><a class="action" href="https://www.linkedin.com/in/ahmedabdelkhalek2/">LinkedIn</a></li>
-        <li><button class="action" type="button" id="print-resume" hidden>Print / Save PDF</button></li>
-      </ul>
-    </div>
-  </div>
-</header>
-<nav class="nav" aria-label="Resume sections">
-  <ul class="wrap" style="margin-inline:auto">
-    <li><a href="#summary">Summary</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#badges">Certifications</a></li><li><a href="#education">Education</a></li>
-  </ul>
-</nav>
-<main id="main" class="wrap">
-  <section id="summary" aria-labelledby="summary-heading">
-    <h2 id="summary-heading">Profile</h2>
-    <p class="summary">I have 10 years in telecom and infrastructure engineering, including more than six years in cloud. My work spans Linux administration, Kubernetes and OpenStack operations, GitOps delivery, and infrastructure as code. I build self-service tools for engineering teams and lead incident response, upgrades, and production releases.</p>
-    <ul class="tags" aria-label="Core technologies"><li>Linux</li><li>Google Cloud</li><li>Kubernetes / GKE</li><li>Terraform</li><li>Argo CD</li><li>OpenStack</li></ul>
-    <div class="practice-map" aria-labelledby="practice-heading">
-      <h3 id="practice-heading">Platform engineering at a glance</h3>
-      <ul class="practice-grid">
-        <li class="practice-card">
-          <span class="practice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="4" y="4" width="16" height="6" rx="1.5"/><rect x="4" y="14" width="16" height="6" rx="1.5"/><path d="M7 7h2m-2 10h2"/></svg></span>
-          <div><strong>Infrastructure</strong><small>Linux · Google Cloud · GKE · OpenStack</small></div>
-        </li>
-        <li class="practice-card">
-          <span class="practice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 7v10m0-3c0-4 12 0 12-6"/></svg></span>
-          <div><strong>Delivery</strong><small>Terraform · Argo CD · Helm · CI/CD</small></div>
-        </li>
-        <li class="practice-card">
-          <span class="practice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-6 4 12 3-6h4"/></svg></span>
-          <div><strong>Reliability</strong><small>Prometheus · Grafana · Incident response</small></div>
-        </li>
-      </ul>
-    </div>
-  </section>
-  <section id="experience" aria-labelledby="experience-heading">
-    <h2 id="experience-heading">Experience</h2>
-    <div class="timeline">
-    <article class="role current">
-      <header><h3>e&amp; (Etisalat UAE) · Cloud &amp; DevOps Expert/Lead</h3><span class="role-date">Mar 2026 to present</span></header>
-      <ul>
-        <li>Built a self-service platform with Terraform modules, Helm templates and standard CI/CD pipelines that let teams provision infrastructure and deploy independently.</li>
-        <li>Operate GitOps delivery across development, staging and production clusters using Argo CD and Helm, with automated tests and rollback.</li>
-        <li>Run Kubernetes upgrades, disaster recovery tests and release readiness. Use Prometheus, Grafana and service-level objectives to guide production operations and incident response.</li>
-      </ul>
-    </article>
-    <article class="role">
-      <header><h3>Deloitte · Senior Cloud/DevOps Consultant</h3><span class="role-date">Sep 2024 to Mar 2026</span></header>
-      <ul>
-        <li>Designed Google Cloud infrastructure with Terraform and migrated containerized applications to Google Kubernetes Engine.</li>
-        <li>Built CI/CD pipelines, deployed event-driven services with Cloud Functions and Pub/Sub, and set up monitoring, alerts and incident runbooks.</li>
-        <li>Managed and mentored analysts, reviewed deliverables and helped resolve technical issues across projects.</li>
-      </ul>
-    </article>
-    <article class="role">
-      <header><h3>Ericsson · Cloud Engineer</h3><span class="role-date">Mar 2020 to Sep 2024</span></header>
-      <ul>
-        <li>Designed and deployed OpenStack and Kubernetes clouds for telecom customers, operating bare-metal infrastructure, virtual machines and containers.</li>
-        <li>Deployed and expanded network functions virtualization infrastructure, and used Linux, Prometheus and Grafana to support production environments.</li>
-      </ul>
-    </article>
-    <article class="role">
-      <header><h3>Ericsson · Earlier network operations roles</h3><span class="role-date">Oct 2016 to Mar 2020</span></header>
-      <p>Supported access networks through incident response, acceptance tests, and hardware and signaling cutovers. Automated recurring work with Python, Bash and Expect and led a first-line support team.</p>
-    </article>
-    </div>
-  </section>
-  <section id="skills" aria-labelledby="skills-heading">
-    <h2 id="skills-heading">Technical skills</h2>
-    <dl class="skills">
-      <div><dt>Cloud &amp; containers</dt><dd>Google Cloud, GKE, Kubernetes, Docker, Helm, OpenStack</dd></div>
-      <div><dt>Infrastructure &amp; automation</dt><dd>Terraform, OpenTofu, Ansible, Python, Bash, Linux</dd></div>
-      <div><dt>Delivery &amp; security</dt><dd>Argo CD, GitHub Actions, GitLab CI, Jenkins, Vault, RBAC</dd></div>
-      <div><dt>Reliability &amp; operations</dt><dd>Prometheus, Grafana, SLIs and SLOs, incident response, disaster recovery</dd></div>
-    </dl>
-  </section>
-  <div class="details-grid">
-    <section id="badges" aria-labelledby="certs-heading">
-      <h2 id="certs-heading">Certifications</h2>
-      <ul class="certs">
-        <li>Google Cloud Professional Cloud Architect</li>
-        <li>Google Cloud Associate Cloud Engineer</li>
-        <li>HashiCorp Certified: Terraform Associate (003)</li>
-        <li>Ericsson Certified Associate: Ericsson Cloud</li>
-      </ul>
-    </section>
-    <section id="education" aria-labelledby="education-heading">
-      <h2 id="education-heading">Education</h2>
-      <h3>Bachelor of Electronics and Communications Engineering</h3>
-      <p class="muted">Mansoura University · 2016</p>
-      <p id="languages">Arabic (native) · English (fluent)</p>
-    </section>
-  </div>
-</main>
-<footer class="wrap foot">Ahmed Abdelkhalek · <a href="#main">Back to resume</a></footer>
-<script>
-const printButton = document.getElementById('print-resume');
-printButton.hidden = false;
-printButton.addEventListener('click', () => window.print());
-if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-  const view = new IntersectionObserver((entries, observer) => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      entry.target.classList.add('motion-pass');
-      observer.unobserve(entry.target);
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Abdelkhalek | Cloud, Platform &amp; DevOps Engineer</title>
+  <meta name="description" content="Cloud, Platform &amp; DevOps Engineer in Dubai with 10 years across cloud, telco cloud and infrastructure. GCP, Kubernetes, Terraform, GitOps and OpenStack.">
+  <meta name="theme-color" content="#f6f4ee">
+  <meta property="og:title" content="Ahmed Abdelkhalek | Cloud, Platform &amp; DevOps Engineer">
+  <meta property="og:description" content="10 years across cloud, telco cloud and infrastructure engineering. GCP, Kubernetes, Terraform, GitOps and OpenStack.">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Abdelkhalek Hassanein Abdelnabi",
+    "alternateName": "Ahmed Abdelkhalek",
+    "jobTitle": "Cloud, Platform & DevOps Engineer",
+    "email": "eng.ahmed7007@gmail.com",
+    "telephone": "+971522024081",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+    },
+    "sameAs": ["https://www.linkedin.com/in/ahmedabdelkhalek2/"],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Mansoura University"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Etisalat UAE"
     }
-  }, { threshold: 0.25 });
-  document.querySelectorAll('.practice-card, .timeline .role').forEach(item => view.observe(item));
-}
-</script>
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to resume</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Ahmed Abdelkhalek, back to top">Ahmed Abdelkhalek</a>
+
+      <div class="header-nav" id="site-menu">
+        <nav aria-label="Resume sections">
+          <ul class="nav-list">
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#education">Education</a></li>
+          </ul>
+        </nav>
+        <a class="nav-pdf" href="AhmedAbdelkhalek-CV-ex.pdf" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h8"/></svg>
+          <span>PDF</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span class="menu-label">Menu</span>
+        <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="hero-id">
+            <img class="portrait" src="images/ahmed-portrait.webp" width="72" height="72" alt="Portrait of Ahmed Abdelkhalek">
+            <p class="hero-location">Dubai, UAE</p>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="h1-line">Ahmed</span>
+            <span class="h1-line">Abdelkhalek</span><span class="visually-hidden"> Hassanein Abdelnabi</span><span class="print-only-inline"> Hassanein Abdelnabi</span>
+          </h1>
+          <p class="hero-role">Cloud, Platform &amp; DevOps Engineer</p>
+          <p class="hero-stack">GCP <span aria-hidden="true">·</span> Kubernetes <span aria-hidden="true">·</span> Terraform <span aria-hidden="true">·</span> GitOps <span aria-hidden="true">·</span> OpenStack</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:eng.ahmed7007@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email Ahmed</span>
+            </a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/ahmedabdelkhalek2/" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <ul class="hero-contact" aria-label="Contact details">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <a href="mailto:eng.ahmed7007@gmail.com">eng.ahmed7007@gmail.com</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+971522024081">+971&nbsp;52&nbsp;202&nbsp;4081</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Dubai, UAE</span>
+            </li>
+          </ul>
+
+          <p class="print-only print-contact">Ahmed Abdelkhalek Hassanein Abdelnabi · Dubai, UAE · +971&nbsp;52&nbsp;202&nbsp;4081 · eng.ahmed7007@gmail.com · linkedin.com/in/ahmedabdelkhalek2</p>
+        </div>
+
+        <aside class="trajectory" aria-labelledby="trajectory-title">
+          <div class="trajectory-head">
+            <p class="panel-label">Career trajectory</p>
+            <p class="panel-range">2016 – Present</p>
+          </div>
+          <h2 class="trajectory-title" id="trajectory-title">From network operations to cloud platforms</h2>
+
+          <ol class="path">
+            <li class="path-item is-current">
+              <span class="path-node" aria-hidden="true"></span>
+              <span class="path-date">2026 – Now</span>
+              <div class="path-body">
+                <p class="path-company">Etisalat UAE <span class="path-current">Current</span></p>
+                <p class="path-role">Cloud &amp; DevOps Expert/Lead</p>
+              </div>
+            </li>
+            <li class="path-item">
+              <span class="path-node" aria-hidden="true"></span>
+              <span class="path-date">2024 – 2026</span>
+              <div class="path-body">
+                <p class="path-company">Deloitte</p>
+                <p class="path-role">Senior Cloud/DevOps Consultant</p>
+              </div>
+            </li>
+            <li class="path-item">
+              <span class="path-node" aria-hidden="true"></span>
+              <span class="path-date">2020 – 2024</span>
+              <div class="path-body">
+                <p class="path-company">Ericsson</p>
+                <p class="path-role">Cloud Engineer</p>
+              </div>
+            </li>
+            <li class="path-item">
+              <span class="path-node" aria-hidden="true"></span>
+              <span class="path-date">2016 – 2020</span>
+              <div class="path-body">
+                <p class="path-company">Ericsson</p>
+                <p class="path-role">Network operations roles</p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="trajectory-foot">3 companies <span aria-hidden="true">·</span> 7 roles <span aria-hidden="true">·</span> 10 years</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="Career at a glance">
+      <div class="wrap facts-grid">
+        <div class="fact">
+          <p class="fact-number">10</p>
+          <p class="fact-label">years of experience across cloud and telco infrastructure</p>
+        </div>
+        <div class="fact">
+          <p class="fact-number">13</p>
+          <p class="fact-label">engineers led across 24/7 operations</p>
+        </div>
+        <div class="fact">
+          <p class="fact-number">180</p>
+          <p class="fact-label">GCP certifications produced through Deloitte’s Gemini CoE</p>
+        </div>
+        <div class="fact">
+          <p class="fact-number">99.9%</p>
+          <p class="fact-label">uptime on cloud and hybrid infrastructure at Deloitte</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="profile" aria-labelledby="profile-heading">
+      <div class="wrap section-grid">
+        <header class="section-rail">
+          <p class="section-num">01</p>
+          <h2 id="profile-heading">Profile</h2>
+          <p class="rail-meta">Cloud · Platform · DevOps</p>
+        </header>
+        <div class="section-body">
+          <p class="profile-lead">Cloud, Platform &amp; DevOps Engineer with 10 years of experience across cloud, telco cloud and infrastructure engineering. I design, build and operate enterprise cloud and Kubernetes platforms across GCP, OpenStack and Linux, with strong expertise in Terraform, GitOps (Argo CD), CI/CD, platform engineering, SRE practices and DevSecOps. I have led engineering teams and delivered scalable, secure and highly available cloud platforms.</p>
+
+          <dl class="focus-list">
+            <div class="focus-item">
+              <dt>Cloud &amp; Kubernetes platforms</dt>
+              <dd>GCP (GKE, Cloud Run, BigQuery, Pub/Sub), OpenStack, Kubernetes and OpenShift</dd>
+            </div>
+            <div class="focus-item">
+              <dt>Infrastructure as code &amp; delivery</dt>
+              <dd>Terraform, OpenTofu, Helm, Argo CD, GitHub Actions, GitLab CI and Jenkins</dd>
+            </div>
+            <div class="focus-item">
+              <dt>Reliability &amp; security</dt>
+              <dd>SRE practices, SLIs/SLOs, Prometheus, Grafana, ELK, HashiCorp Vault, zero trust and policy-as-code</dd>
+            </div>
+            <div class="focus-item">
+              <dt>Technical leadership</dt>
+              <dd>13-engineer operations team, customer technical anchor, change and release management</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="wrap section-grid">
+        <header class="section-rail">
+          <p class="section-num">02</p>
+          <h2 id="experience-heading">Experience</h2>
+          <p class="rail-meta">7 roles · 3 companies<br>Oct 2016 – Present</p>
+        </header>
+        <div class="section-body">
+          <div class="timeline">
+
+            <article class="role role-current" aria-labelledby="role-etisalat">
+              <header class="role-head">
+                <div>
+                  <h3 class="role-title" id="role-etisalat">Cloud &amp; DevOps Expert/Lead</h3>
+                  <p class="role-company">Etisalat UAE</p>
+                </div>
+                <p class="role-date">Mar 2026 – Present</p>
+              </header>
+
+              <h4 class="role-subhead">Technical</h4>
+              <ul class="bullets">
+                <li>Implemented DevSecOps gates in CI/CD (SonarQube, Snyk, Trivy) that block vulnerable builds before production deployment and drive remediation with development teams.</li>
+                <li>Built Prometheus and Grafana dashboards with ELK and Loki centralized logging, and defined SLIs/SLOs and alerts for critical services, reducing downtime by <strong>30%</strong>.</li>
+                <li>Developed Python and Go microservices and internal tools, including Kafka-based event pipelines, to automate deployment and monitoring workflows.</li>
+                <li>Built and operate Argo CD and Helm GitOps delivery across multiple clusters and environments (dev, staging, production) with Git-driven rollouts, automated testing and rollback.</li>
+                <li>Run change and release management: approve change requests and release readiness, enforce rollback and risk-mitigation plans, and validate stability after every release.</li>
+                <li>Automated Terraform and OpenTofu provisioning of VMs, Kubernetes clusters and networking, so every environment is repeatable and consistent.</li>
+                <li>Built an internal developer platform (self-service Terraform modules, Helm templates, golden-path pipelines) so teams can provision and deploy on their own.</li>
+                <li>Run backup and disaster recovery for storage, cloud and Kubernetes workloads (schedules, retention, DR tests), plus Kubernetes upgrades and patching with rolling updates and tested rollback.</li>
+                <li>Secured clusters with Vault secrets management, RBAC, network policies and security groups on Zero Trust principles, and enforce policy-as-code guardrails.</li>
+                <li>Lead major-incident bridges and technical investigations; write RCAs and preventive actions that reduce recurring incidents and improve MTTR.</li>
+                <li>Led migration of applications to the cloud within the software development life cycle.</li>
+                <li>Deploy and operate OpenShift Virtualization and OpenShift AI on bare-metal GPU nodes for containerized ML workloads, and Istio service mesh for secure service-to-service traffic.</li>
+              </ul>
+
+              <h4 class="role-subhead">Management</h4>
+              <ul class="bullets">
+                <li>Act as the Customer Technical Anchor: own customer inquiries, incidents, service requests and change requests end to end; translate business requirements into technical plans and lead RCA and service-improvement reviews.</li>
+                <li>Manage vendor and customer escalations across infrastructure, cloud platforms, DevOps tooling and application lifecycle, validating vendor root cause before closure.</li>
+                <li>Lead a cross-functional operations team of <strong>13 engineers</strong> (4 L2, 9 L1) with 24/7 coverage and SLA compliance, providing escalation support, technical direction, prioritization and mentorship.</li>
+                <li>Manage rosters, shift scheduling and resource allocation; run performance reviews, mentoring and skills development; support audit and compliance and improve processes to reduce MTTR and raise service reliability.</li>
+              </ul>
+            </article>
+
+            <article class="role" aria-labelledby="role-deloitte">
+              <header class="role-head">
+                <div>
+                  <h3 class="role-title" id="role-deloitte">Senior Cloud/DevOps Consultant</h3>
+                  <p class="role-company">Deloitte</p>
+                </div>
+                <p class="role-date">Sep 2024 – Mar 2026</p>
+              </header>
+
+              <ul class="bullets">
+                <li>Operated cloud and hybrid infrastructure (compute, storage, networking, containers), including GCP core services, at <strong>99.9% uptime</strong> through design and monitoring.</li>
+                <li>Designed and deployed GCP infrastructure from scratch with Python, Bash, Kubernetes, Helm and Terraform, and took part in similar builds on Azure and AWS; automated GCP provisioning with Terraform and Google Deployment Manager, cutting manual setup time by about <strong>75%</strong>.</li>
+                <li>Built CI/CD pipelines with GitHub Actions, GitLab, Jenkins and Ansible, with automated testing, repeatable deployments, rollback procedures and shorter release times.</li>
+                <li>Containerized legacy applications with Docker and migrated workloads to Google Kubernetes Engine (GKE), improving scalability and resilience.</li>
+                <li>Designed and implemented serverless applications with App Engine and Cloud Functions, and Pub/Sub event-driven pipelines processing over <strong>1M events per day</strong> at 99.9% reliability.</li>
+                <li>Configured Cloud Monitoring, logging and alerts and wrote incident runbooks that improved MTTR and operational handover; used MongoDB as a NoSQL backend for scalable microservices, with performance tuning and replication optimization.</li>
+                <li>Ran FinOps reviews of cloud billing and cost-management tools to identify and act on cost-optimization opportunities; applied baseline security controls in test environments after security workshops.</li>
+              </ul>
+
+              <h4 class="role-subhead">Team leadership</h4>
+              <ul class="bullets">
+                <li>Managed and mentored a team of <strong>6 analysts</strong> who reported directly to me: assigned training courses, coached career paths, reviewed deliverables, resolved daily project issues and escalated to senior management when needed.</li>
+              </ul>
+
+              <h4 class="role-subhead">Gemini Center of Excellence (GCP adoption)</h4>
+              <ul class="bullets">
+                <li>Founded and led the Gemini CoE to accelerate GCP adoption across the Deloitte office. Delivered hands-on training across infrastructure, data engineering and AI, producing <strong>180 GCP certifications</strong> from Associate to Professional level, including Professional Cloud Architect, Professional Machine Learning Engineer and Generative AI Leader.</li>
+                <li>Ran a company hackathon that produced <strong>4 generative-AI concepts</strong>. As project lead, managed a 4-analyst team that built <strong>2 customer-facing PoCs</strong>, demoed to clients and taken forward in presales discussions.</li>
+              </ul>
+            </article>
+
+            <article class="role" aria-labelledby="role-ericsson-cloud">
+              <header class="role-head">
+                <div>
+                  <h3 class="role-title" id="role-ericsson-cloud">Cloud Engineer</h3>
+                  <p class="role-company">Ericsson</p>
+                </div>
+                <p class="role-date">Mar 2020 – Sep 2024</p>
+              </header>
+
+              <ul class="bullets">
+                <li>Designed and deployed OpenStack and Kubernetes clouds for customers and managed multiple enterprise clouds on bare metal, VMs and containers, including tenants, quotas, alarms, networks and Heat templates; worked as OpenStack and Linux administrator (Neutron, Nova, Cinder, Horizon, Ceilometer, Heat, Glance, Swift) with deep Linux knowledge from kernel and networking to storage and applications.</li>
+                <li>Developed more than <strong>50 scripts and tools</strong> in Python, Bash, Perl and Expect to automate tasks, reducing manual work by <strong>50%</strong>.</li>
+                <li>Delivered over <strong>40 technical presentations</strong> to technical and non-technical customer stakeholders, improving client understanding and satisfaction, and wrote <strong>15+ technical documents</strong>, user guides and reports for project execution and client onboarding, reducing support tickets by <strong>25%</strong>.</li>
+                <li>Worked with application engineers and project managers on <strong>5 major projects</strong> with close to 100% on-time delivery, and ran cloud training sessions and workshops.</li>
+                <li>Used monitoring frameworks (Prometheus, Grafana, Datadog, Dynatrace) to keep a 24x7 production environment reliable; worked with Docker and SQL.</li>
+              </ul>
+
+              <h4 class="role-subhead">Achievements</h4>
+              <ul class="bullets">
+                <li>Implemented NFVI environments for TE and Etisalat Misr and managed NFVI for clients including Orange and STC, receiving customer appreciation for dedication and prompt support; expanded Kubernetes clusters and NFVI across Egypt, the Gulf and North Africa, managing hardware (switches, servers, cabling) and software (compute nodes, OpenStack, Kubernetes).</li>
+              </ul>
+            </article>
+
+            <article class="role" aria-labelledby="role-ericsson-l2">
+              <header class="role-head">
+                <div>
+                  <h3 class="role-title" id="role-ericsson-l2">L2 Support Engineer</h3>
+                  <p class="role-company">Ericsson</p>
+                </div>
+                <p class="role-date">Oct 2018 – Mar 2020</p>
+              </header>
+
+              <ul class="bullets">
+                <li>Customer support and automation engineer for the Etisalat Misr Managed Service project: handled daily customer tasks, opened CSRs with the global support team and followed them to closure.</li>
+                <li>Wrote Python, Bash and Expect automation scripts for daily and monthly tasks; worked on Linux systems and SQL queries.</li>
+                <li>Handled BSS operations and outages, configured BSS parameters, trialed new features, and handled performance degradation; prepared scripts for hardware and signaling expansions and cutovers in low-traffic windows, ran acceptance tests with roll-out teams, and handled emergencies with 2nd and 3rd line teams.</li>
+              </ul>
+
+              <h4 class="role-subhead">L1 Team Leader</h4>
+              <ul class="bullets">
+                <li>Managed a team of <strong>8</strong>, providing daily support and guidance, running knowledge sessions and coordinating with management for continuous improvement.</li>
+              </ul>
+            </article>
+
+            <article class="role role-compact" aria-labelledby="role-ericsson-backoffice">
+              <header class="role-head">
+                <div>
+                  <h3 class="role-title" id="role-ericsson-backoffice">BackOffice Engineer</h3>
+                  <p class="role-company">Ericsson</p>
+                </div>
+                <p class="role-date">Oct 2017 – Oct 2018</p>
+              </header>
+              <ul class="bullets">
+                <li>Troubleshot access network problems and outages, corrected configuration errors on Ericsson BSS nodes, and supported field engineers for Ericsson and ZTE; ran periodic network backups and health checks, analyzed RAN systems and KPIs, and handled alarms and tickets using AMOS/MOSHELL and OSS Common.</li>
+              </ul>
+            </article>
+
+            <article class="role role-compact" aria-labelledby="role-ericsson-l1">
+              <header class="role-head">
+                <div>
+                  <h3 class="role-title" id="role-ericsson-l1">L1 Support Engineer</h3>
+                  <p class="role-company">Ericsson</p>
+                </div>
+                <p class="role-date">Mar 2017 – Oct 2017</p>
+              </header>
+              <ul class="bullets">
+                <li>Monitored network KPIs for Ericsson, ZTE and Huawei, did first-level troubleshooting and escalated through trouble tickets; ran daily and weekly KPI health checks.</li>
+              </ul>
+            </article>
+
+            <article class="role role-compact" aria-labelledby="role-ericsson-frontoffice">
+              <header class="role-head">
+                <div>
+                  <h3 class="role-title" id="role-ericsson-frontoffice">Front Office Engineer</h3>
+                  <p class="role-company">Ericsson</p>
+                </div>
+                <p class="role-date">Oct 2016 – Mar 2017</p>
+              </header>
+              <ul class="bullets">
+                <li>Monitored alarms for Ericsson, ZTE and Huawei sites and servers, contacted site retention teams, and diagnosed internal BTS faults using fault codes, cabinet and TRU types.</li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="wrap section-grid">
+        <header class="section-rail">
+          <p class="section-num">03</p>
+          <h2 id="skills-heading">Technical skills</h2>
+          <p class="rail-meta">8 areas of practice</p>
+        </header>
+        <div class="section-body">
+          <dl class="skills-grid">
+            <div class="skill-row">
+              <dt>Cloud platforms</dt>
+              <dd>GCP (GKE, Compute Engine, Cloud Run, BigQuery, Pub/Sub, IAM) · AWS · Azure · OpenStack</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Containers &amp; orchestration</dt>
+              <dd>Kubernetes (GKE, EKS, AKS) · OpenShift · Docker · Helm · Istio · Argo CD (GitOps)</dd>
+            </div>
+            <div class="skill-row">
+              <dt>IaC &amp; automation</dt>
+              <dd>Terraform · OpenTofu · Ansible · Python · Bash · Policy-as-code</dd>
+            </div>
+            <div class="skill-row">
+              <dt>CI/CD &amp; DevSecOps</dt>
+              <dd>GitHub Actions · GitLab CI · Jenkins · SonarQube · Snyk · Trivy · HashiCorp Vault</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Linux &amp; networking</dt>
+              <dd>RHEL · Ubuntu · Windows · TCP/IP · DNS · DHCP · VLAN · BGP · VXLAN · SDN</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Monitoring, storage &amp; security</dt>
+              <dd>Prometheus · Grafana · ELK · OpenTelemetry · Ceph · PostgreSQL · IAM/RBAC · Zero Trust · SLI/SLO</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Operations</dt>
+              <dd>P1/P2 incident command, RCA, blameless post-mortems, runbooks and SOPs, change and release management, DR testing, on-call, Kafka</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Platform &amp; SRE</dt>
+              <dd>Internal developer platform, golden paths, SLI/SLO and error budgets, FinOps, policy-as-code, OpenShift Virtualization and OpenShift AI (bare-metal GPU nodes), containerized ML workloads, chaos engineering basics</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications" aria-labelledby="certifications-heading">
+      <div class="wrap section-grid">
+        <header class="section-rail">
+          <p class="section-num">04</p>
+          <h2 id="certifications-heading">Certifications</h2>
+          <p class="rail-meta">4 earned · 1 in progress</p>
+        </header>
+        <div class="section-body">
+          <ul class="cert-list">
+            <li class="cert-row">
+              <span class="cert-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="cert-name">GCP Professional Cloud Architect</span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="cert-name">HashiCorp Certified: Terraform Associate (003)</span>
+            </li>
+            <li class="cert-row cert-progress">
+              <span class="cert-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </span>
+              <span class="cert-name">Kubernetes CKA and CKAD</span>
+              <span class="cert-status">In progress</span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="cert-name">GCP Associate Cloud Engineer</span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="cert-name">Ericsson Certified Associate: Ericsson Cloud (OpenStack, Kubernetes)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="wrap section-grid">
+        <header class="section-rail">
+          <p class="section-num">05</p>
+          <h2 id="education-heading">Education</h2>
+          <p class="rail-meta">2011 – 2016</p>
+        </header>
+        <div class="section-body">
+          <div class="education-head">
+            <div>
+              <h3 class="education-degree">Bachelor of Electronics and Communications Engineering</h3>
+              <p class="education-school">Mansoura University, Mansoura, Egypt</p>
+            </div>
+            <p class="education-date">Oct 2011 – Aug 2016</p>
+          </div>
+
+          <div class="languages" id="languages">
+            <h3 class="languages-title">Languages</h3>
+            <p class="languages-line">Arabic (native) <span aria-hidden="true">·</span> English (fluent)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <div class="footer-id">
+        <p class="footer-name">Ahmed Abdelkhalek Hassanein Abdelnabi</p>
+        <p class="footer-role">Cloud, Platform &amp; DevOps Engineer · Dubai, UAE</p>
+      </div>
+      <ul class="footer-links" aria-label="Contact and links">
+        <li><a href="mailto:eng.ahmed7007@gmail.com">Email</a></li>
+        <li><a href="tel:+971522024081">+971&nbsp;52&nbsp;202&nbsp;4081</a></li>
+        <li><a href="https://www.linkedin.com/in/ahmedabdelkhalek2/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="AhmedAbdelkhalek-CV-ex.pdf" target="_blank" rel="noopener">Download PDF</a></li>
+      </ul>
+    </div>
+    <div class="wrap footer-base">
+      <p>© 2026 Ahmed Abdelkhalek</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
 </body>
 </html>
